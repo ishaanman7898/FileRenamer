@@ -26,10 +26,23 @@ This utility solves that frustration. By bypassing standard File Explorer restri
 
 Usage
 
-- Run the GUI with Python 3: `python filerenamer.py`
+### Run from Python
+
+If you have Python installed, run the app directly from the repo:
+
+```powershell
+python filerenamer.py
+```
+
+Then:
+
 - Click "Select Files" to choose one or more files, or use "Add Path" to paste/open a single file path.
 - Select an entry, type a new name in the box, choose whether to keep the original extension, then click "Apply Rename".
 - To remove a stubborn file, select it and click "Delete Selected".
+
+### Run the standalone EXE
+
+If you distribute the built `dist\FileRenamer.exe`, users do not need Python installed on their machine. The EXE includes the runtime dependencies needed to run the app.
 
 New features
 
@@ -53,6 +66,8 @@ pip install -r requirements.txt
 ```
 
 The built `FileRenamer.exe` will be inside the `dist` folder.
+
+The standalone EXE can be copied to another Windows machine and run without installing Python.
 
 Notes
 
